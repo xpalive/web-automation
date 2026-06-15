@@ -1,0 +1,11 @@
+# Node.js 依赖（运行时安装，不进 git）
+node_modules/
+
+# 运行时缓存（OCR 模型数据等，可重建）
+.cache/
+
+# Playwright 测试登录凭证（含 cookies/token，绝对不能提交）
+playwright-tests/auth/auth.json
+
+# Playwright 测试运行产物（截图、验证码等）
+playwright-tests/output/
